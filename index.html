@@ -5,6 +5,10 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>ánima, tu experiencia</title>
 <meta name="description" content="Fichas de cada café, recomendación de preparación y comunidad de ánima.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="theme-color" content="#f2f2ef">
 <style>
 html{scroll-behavior:smooth}img{max-width:100%}
 
@@ -15,7 +19,12 @@ html{scroll-behavior:smooth}img{max-width:100%}
 @font-face{font-family:AnimaMono;src:url(AnimaMono-Regular.woff2) format("woff2")}
 body{margin:0}
 a{color:inherit}a:hover{opacity:.85}
-.hero{background:linear-gradient(90deg,rgba(7,8,32,.94),rgba(7,8,32,.82) 45%,rgba(7,8,32,.35) 75%,rgba(7,8,32,.15)),url(humo.jpg) right center/cover no-repeat,#070820}
+.hero{position:relative;overflow:hidden;background:#f2f2ef}
+.hero::before{content:"";position:absolute;top:0;right:0;height:100%;aspect-ratio:1100/1644;background:url(humo.jpg) center/cover no-repeat;-webkit-mask-image:linear-gradient(to right,transparent,#000 40%);mask-image:linear-gradient(to right,transparent,#000 40%)}
+.hero>div{position:relative;z-index:1}
+.hero-dark{background:#070820}
+.hero-dark::before{display:none}
+@media (max-width:760px){.hero::before{left:0;width:100%;aspect-ratio:auto;opacity:.35;-webkit-mask-image:none;mask-image:none}}
 .grano{background:linear-gradient(rgba(7,8,32,.55),rgba(7,8,32,.7)),url(grano.jpg) center/cover,#070820}
 .f-brasil{background:linear-gradient(rgba(7,8,32,.15),rgba(7,8,32,.45)),url(brasil.jpg) center/cover,#3f49ad}
 .f-honduras{background:linear-gradient(rgba(7,8,32,.15),rgba(7,8,32,.45)),url(honduras.jpg) center/cover,#2a86a6}
@@ -26,10 +35,10 @@ a{color:inherit}a:hover{opacity:.85}
 <body>
 <div style="width:100%;font-family:Jost,sans-serif;font-weight:300;color:#070820;background:#f2f2ef;position:relative">
 
-<header style="background:#070820;color:#dfe3fb">
+<header style="background:#f2f2ef;color:#2f3e7c;border-bottom:1px solid #dde3ee">
 <nav style="max-width:1200px;margin:0 auto;padding:18px 32px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px">
-<a href="#inicio" style="text-decoration:none;display:block"><img src="logo-descriptor.svg" alt="ánima, Café de especialidad" style="display:block;height:56px;width:auto"></a>
-<div style="display:flex;flex-wrap:wrap;align-items:center;gap:26px;font-size:15px;color:#e2e9ff">
+<a href="#inicio" style="text-decoration:none;display:block"><img src="logo-descriptor-indigo.svg" alt="ánima, Café de especialidad" style="display:block;height:56px;width:auto"></a>
+<div style="display:flex;flex-wrap:wrap;align-items:center;gap:26px;font-size:15px;color:#2f3e7c">
 <a href="#fichas" style="text-decoration:none">Fichas</a>
 <a href="#preparacion" style="text-decoration:none">Preparación</a>
 <a href="#contanos" style="text-decoration:none">Contanos</a>
@@ -39,13 +48,13 @@ a{color:inherit}a:hover{opacity:.85}
 </nav>
 </header>
 
-<section id="inicio" class="hero" style="color:#fff">
+<section id="inicio" class="hero" style="color:#2f3e7c">
 <div style="max-width:1200px;margin:0 auto;padding:120px 32px 128px;display:flex;flex-direction:column;gap:26px;align-items:flex-start">
-<span style="font-family:AnimaMono,monospace;letter-spacing:.12em;text-transform:uppercase;font-size:14px;color:#ffffff">Café de especialidad</span>
+<span style="font-family:AnimaMono,monospace;letter-spacing:.12em;text-transform:uppercase;font-size:14px;color:#2f3e7c">Café de especialidad</span>
 <h1 style="margin:0;font-family:Gloock,serif;font-weight:400;font-size:clamp(38px,4.6vw,62px);line-height:1.1;max-width:780px">Estamos contentos de que hayas elegido disfrutar o regalar esta experiencia.</h1>
-<p style="margin:0;font-size:20px;line-height:1.5;max-width:560px;color:#e2e9ff">Seleccionamos estos cafés por el disfrute genuino de encontrar una sensación diferente en cada taza.</p>
-<p style="margin:0;font-size:20px;line-height:1.5;max-width:560px;color:#e2e9ff">Preparamos para vos las fichas de cada origen, una recomendación de preparación, entre otras sorpresas para la comunidad.</p>
-<a href="#fichas" style="text-decoration:none;background:#96c3f6;color:#070820;font-weight:500;font-size:17px;padding:17px 32px;border-radius:999px;margin-top:6px">Ver las fichas</a>
+<p style="margin:0;font-size:20px;line-height:1.5;max-width:560px;color:#070820">Seleccionamos estos cafés por el disfrute genuino de encontrar una sensación diferente en cada taza.</p>
+<p style="margin:0;font-size:20px;line-height:1.5;max-width:560px;color:#070820">Preparamos para vos las fichas de cada origen, una recomendación de preparación, entre otras sorpresas para la comunidad.</p>
+<a href="#fichas" style="text-decoration:none;background:#2f3e7c;color:#ffffff;font-weight:500;font-size:17px;padding:17px 32px;border-radius:999px;margin-top:6px">Ver las fichas</a>
 </div>
 </section>
 
@@ -139,11 +148,11 @@ a{color:inherit}a:hover{opacity:.85}
 <span style="font-family:AnimaMono,monospace;letter-spacing:.12em;text-transform:uppercase;font-size:13px;color:#2f3e7c">Volver a pedir</span>
 <h2 style="margin:0;font-family:Gloock,serif;font-weight:400;font-size:44px;line-height:1.1;color:#2f3e7c">Si querés volver a pedir alguno, escribinos y te contamos la disponibilidad.</h2>
 </div>
-<a href="#LINK_WHATSAPP" style="text-decoration:none;display:flex;align-items:center;gap:12px;background:#2f3e7c;color:#fff;font-weight:500;font-size:17px;padding:17px 32px;border-radius:999px"><svg aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20l1.3-3.9A8 8 0 1 1 8 18.8Z"></path><path d="M9.2 9.3c.3 2.2 2.6 4.5 4.8 4.9l1.1-1.1 1.6.8c-.1 1-1 1.8-2 1.7-3.2-.4-6-3.2-6.4-6.4-.1-1 .7-1.9 1.7-2l.8 1.6Z"></path></svg>Consultar disponibilidad por WhatsApp</a>
+<a href="https://wa.me/5492974721739?text=Hola%2C%20quer%C3%ADa%20consultar%20disponibilidad%20de%20caf%C3%A9%20%C3%A1nima." target="_blank" rel="noopener" style="text-decoration:none;display:flex;align-items:center;gap:12px;background:#2f3e7c;color:#fff;font-weight:500;font-size:17px;padding:17px 32px;border-radius:999px"><svg aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20l1.3-3.9A8 8 0 1 1 8 18.8Z"></path><path d="M9.2 9.3c.3 2.2 2.6 4.5 4.8 4.9l1.1-1.1 1.6.8c-.1 1-1 1.8-2 1.7-3.2-.4-6-3.2-6.4-6.4-.1-1 .7-1.9 1.7-2l.8 1.6Z"></path></svg>Consultar disponibilidad por WhatsApp</a>
 </div>
 </section>
 
-<section id="comunidad" class="hero" style="color:#fff">
+<section id="comunidad" class="hero hero-dark" style="color:#fff">
 <div style="max-width:1200px;margin:0 auto;padding:104px 32px;display:flex;flex-direction:column;gap:24px;align-items:flex-start">
 <span style="font-family:AnimaMono,monospace;letter-spacing:.12em;text-transform:uppercase;font-size:13px;color:#96c3f6">Comunidad</span>
 <h2 style="margin:0;font-family:Gloock,serif;font-weight:400;font-size:44px;line-height:1.15;max-width:640px">La comunidad recién empieza. Si querés ser parte desde el principio, te esperamos.</h2>
@@ -156,13 +165,13 @@ a{color:inherit}a:hover{opacity:.85}
 <div><img src="logo-descriptor.svg" alt="ánima, Café de especialidad" style="display:block;height:96px;width:auto"></div>
 <div style="display:flex;flex-direction:column;gap:10px;font-size:16px">
 <span>Entregas en Comodoro Rivadavia y Rada Tilly.</span>
-<a href="#LINK_WHATSAPP">WhatsApp</a>
+<a href="https://wa.me/5492974721739" target="_blank" rel="noopener">WhatsApp</a>
 <a href="#LINK_INSTAGRAM">Instagram</a>
 </div>
 </div>
 </footer>
 
-<a href="#LINK_WHATSAPP" aria-label="Escribinos por WhatsApp" style="position:fixed;right:24px;bottom:24px;width:60px;height:60px;border-radius:999px;background:#2f3e7c;display:flex;align-items:center;justify-content:center;box-shadow:0 6px 20px rgba(7,8,32,.35)">
+<a href="https://wa.me/5492974721739" target="_blank" rel="noopener" aria-label="Escribinos por WhatsApp" style="position:fixed;right:24px;bottom:24px;width:60px;height:60px;border-radius:999px;background:#2f3e7c;display:flex;align-items:center;justify-content:center;box-shadow:0 6px 20px rgba(7,8,32,.35)">
 <svg aria-hidden="true" viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20l1.3-3.9A8 8 0 1 1 8 18.8Z"></path><path d="M9.2 9.3c.3 2.2 2.6 4.5 4.8 4.9l1.1-1.1 1.6.8c-.1 1-1 1.8-2 1.7-3.2-.4-6-3.2-6.4-6.4-.1-1 .7-1.9 1.7-2l.8 1.6Z"></path></svg>
 </a>
 
